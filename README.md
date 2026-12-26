@@ -342,6 +342,8 @@
 | [okx-cex-smartmoney](https://github.com/PlaceNL2026/okx-agent-trade-kit/tree/main/skills/okx-cex-smartmoney) | Smart Money analytics on OKX: leaderboard traders, position tracking, trade records, aggregated consensus signals, and signal history. |
 | [okx-cex-trade](https://github.com/PlaceNL2026/okx-agent-trade-kit/tree/main/skills/okx-cex-trade) | Use this skill when the user asks to 'buy BTC', 'sell ETH', 'place a limit order', 'cancel my order', 'amend my order', 'long BTC perp', 'short ETH swap', 'open a position', 'close a position', 'set T... |
 | [okx-sentiment-tracker](https://github.com/PlaceNL2026/okx-agent-trade-kit/tree/main/skills/okx-sentiment-tracker) | Use this skill when the user asks about: 'any crypto news', 'latest news', 'market update', 'daily briefing', 'BTC news', 'ETH news', 'news on SOL', 'search SEC ETF', 'regulation news', 'Bitcoin halvi... |
+| [idioma/txguard](https://github.com/idioma/txguard) | ![](https://img.shields.io/github/stars/idioma/txguard?style=flat-square&logo=github) | `Community` | '26.12 | 10개 EVM 체인 및 Solana 서명 전 트랜잭션 시뮬레이션, 토큰 허니팟 탐지, EIP-712/EIP-7702 서명 방화벽 원격 MCP 서버 |
+| [idioma/swaprail](https://github.com/idioma/swaprail) | ![](https://img.shields.io/github/stars/idioma/swaprail?style=flat-square&logo=github) | `Community` | '26.12 | 10개 EVM 체인 비수탁 최적가 토큰 스왑 견적 및 미서명 calldata 생성 원격 MCP 서버 |
 
 </details>
 
