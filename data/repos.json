@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "lastUpdated": "2026-06-15T15:42:46.504Z",
-    "totalEntries": 64,
+    "lastUpdated": "2026-12-27T01:23:31.349Z",
+    "totalEntries": 65,
     "totalSkills": 149
   },
   "sections": [
@@ -2213,6 +2213,25 @@
             "starsPrev": 614,
             "archived": false,
             "lastPush": "2026-05-18T06:38:51Z",
+            "exists": true
+          }
+        },
+        {
+          "owner": "bitpont",
+          "repo": "mcp-server",
+          "type": "Official",
+          "addedDate": "2026-12-27",
+          "description": {
+            "ko": "[Bitpont 연결 가이드](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/)로 호스팅된 MCP 서버에 연결해 스왑 견적과 브리지 경로를 비교하고 별도 도구로 서명된 거래를 제출합니다.",
+            "en": "[Connect to Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) to compare swap quotes and bridge routes over hosted MCP, with separate tools for signed transaction submission.",
+            "ja": "[Bitpont の接続ガイド](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/)に従ってホスト型 MCP サーバーに接続し、スワップの見積もりやブリッジ経路を比較できます。署名済み取引の送信には別のツールを使います。"
+          },
+          "status": "active",
+          "health": {
+            "archived": false,
+            "lastPush": "2026-12-26T23:24:31Z",
+            "stars": 0,
+            "starsPrev": 0,
             "exists": true
           }
         }
